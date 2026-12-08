@@ -1,0 +1,78 @@
+
+
+*{ background-color:pink ;
+    
+}
+
+body{
+    text-align: center;
+
+}
+
+#navbar{
+     height: 60px;
+     width: 1800px;
+    background-color:rgb(31, 12, 12) ;
+
+
+}
+a{
+    margin-right: 230px;
+    color: azure;
+    background-color: rgb(31, 12, 12);
+}
+
+
+
+#navbar{
+    position: fixed;
+    top: 2px;
+}
+
+
+#box1{
+    
+background-image:url(../../Pictures/IMG_20260510_193235053.jpg.jpeg);
+background-size: cover;
+height: 200px;
+width: 200px;
+display: inline-block;
+margin-left: 100px ;
+}
+
+#box1:hover{
+transition: all 2s ease-in-out;
+transform: scale(1.09)
+}
+
+
+#box2{
+
+background-image:url(../../Pictures/2b021983-a59a-4af5-9c47-2a0a383f8198.jfif);
+background-size: cover;
+height: 200px;
+width: 200px;
+display: inline-block;
+margin-left: 100px;
+}
+
+#box3{
+background-image: url(../../Pictures/IMG_20260705_070402272.jpg.jpeg);
+
+background-size: cover;
+height: 200px;
+width: 200px;
+display: inline-block;
+margin-left: 100px ;
+
+}
+
+
+#box4{
+background-image:  url(../../Pictures/picture.1.jpg );
+background-size: cover;
+height: 200px; 
+width: 200px;
+display: inline-block;
+margin-left: 100px ;
+}
